@@ -1,0 +1,22 @@
+mat-card {
+  margin: 1rem;
+}
+
+mat-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.table-container {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+}
+
+mat-paginator {
+  margin-top: 1rem;
+}

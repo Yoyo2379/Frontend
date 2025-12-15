@@ -1,0 +1,39 @@
+:host {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+mat-toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.sidenav-container {
+  flex: 1;
+  height: calc(100vh - 64px);
+  overflow: hidden;
+}
+
+mat-sidenav {
+  width: 250px;
+  padding: 1rem 0;
+}
+
+mat-sidenav-content {
+  overflow-y: auto;
+}
+
+.content {
+  min-height: 100%;
+  background-color: #f5f5f5;
+}
+
+.spacer {
+  flex: 1 1 auto;
+}
+
+.active {
+  background-color: rgba(0, 0, 0, 0.04);
+}
